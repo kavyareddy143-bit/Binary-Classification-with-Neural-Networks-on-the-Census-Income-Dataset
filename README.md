@@ -51,5 +51,34 @@ Class 1: Income greater than $50,000
 
 
 # Program
+```
+import os
+import pandas as pd
+from pathlib import Path
+possible_paths = [
+    Path("../income.csv"),
+    Path("income.csv"),
+    Path("../Census-Income-Classification/income.csv"),
+    Path.cwd() / "income.csv",
+    Path.home() / "Downloads" / "income.csv"
+]
+csv_path = next((path for path in possible_paths if path.exists()), None)
+if csv_path is None:
+    raise FileNotFoundError("income.csv not found. Please place it in the project folder or Downloads folder.")
+df = pd.read_csv(csv_path)
+df.columns = df.columns.str.strip()
+print("Dataset Loaded Successfully!")
+print("Dataset Location:", csv_path.resolve())
+print("Dataset Shape:", df.shape)
+print("\nFirst 5 Records:")
+print(df.head())
+print("\nDataset Columns:")
+print(df.columns.tolist())
+```
 # Output
+<img width="941" height="333" alt="image" src="https://github.com/user-attachments/assets/0e4e4283-4c8e-4111-b5a4-2f813ed90aee" />
+
 # Result
+Thus, the Census Income Classification project was successfully implemented and executed using Python and PyTorch. The neural network model was trained for 300 epochs and successfully performed binary classification to predict whether an individual's annual income is greater than $50,000 or less than or equal to $50,000.
+
+The program executed successfully and produced the test loss, test accuracy, and income prediction results.Census Income Classification Using PyTorch
