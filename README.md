@@ -5,7 +5,7 @@ Census Income Classification Using PyTorch
 
 To develop a binary classification model using PyTorch to predict whether an individual's annual income is greater than $50,000 or less than or equal to $50,000 using the Census Income Dataset.
 
-# OBJECTIVES
+## OBJECTIVES
 
 1.To load and understand the Census Income Dataset.
 2.To separate categorical, continuous and label columns.
@@ -15,7 +15,7 @@ To develop a binary classification model using PyTorch to predict whether an ind
 6.To train the model using Adam optimizer.
 7.To evaluate the model using test loss and accuracy.
 
-# SOFTWARE REQUIREMENTS
+## SOFTWARE REQUIREMENTS
 
 1.Operating System: Windows 11
 2.Programming Language: Python
@@ -24,7 +24,7 @@ To develop a binary classification model using PyTorch to predict whether an ind
 5.Libraries: NumPy, Pandas, Scikit-learn
 Notebook: Jupyter Notebook
 
-# DATASET DESCRIPTION
+## DATASET DESCRIPTION
 
 Dataset Name: Census Income Dataset
 File Name: income.csv
@@ -33,7 +33,7 @@ Target Column: label
 Class 0: Income less than or equal to $50,000
 Class 1: Income greater than $50,000
 
-# PROCEDURE
+## PROCEDURE
 
 1.Import the required libraries.
 2.Set random seed for reproducibility.
